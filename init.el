@@ -42,15 +42,6 @@
         (string-suffix-p ".o" filename)))
   (add-to-list 'treemacs-ignored-file-predicates #'my/treemacs-ignore-haskell-artifacts))
 
-(use-package smalltalk-mode
-  :ensure t
-  :mode ("\\.st\\'" . smalltalk-mode)
-  :config
-  (add-hook 'smalltalk-mode-hook
-            (lambda ()
-              (setq-local tab-width 4)
-              (setq-local smalltalk-indent-amount 4))))
-
 (use-package haskell-mode
   :ensure t
   :hook (haskell-mode . turn-on-haskell-indentation))
